@@ -1,0 +1,47 @@
+# Python environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Model weights
+*.pth
+*.pt
+*.onnx
+*.h5
+*.keras
+
+# Datasets
+datasets/
+data/
+models/
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Temporary files
+*.log
+.DS_Store
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# Testing and cache
+.pytest_cache/
+.coverage
+.ruff_cache/
+!Robust_AI_Models/Xception/best_xception.pth
